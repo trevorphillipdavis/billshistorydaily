@@ -1,7 +1,7 @@
 {
   "dateKey": "2026-12-11",
   "date": "December 11, 2026",
-  "fetchedAt": "2026-12-12T01:02:45.945Z",
+  "fetchedAt": "2026-12-12T23:36:05.808Z",
   "articles": [
     {
       "title": "Buffalo Bills injury report vs. Packers | Week 14",
@@ -58,292 +58,310 @@
       "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/zdujmdxiascn3pnxwzst"
     },
     {
-      "title": "Josh Jacobs among Packers questionable for Sunday vs. Bills",
-      "source": "Pro Football Talk",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-among-packers-questionable-for-sunday-vs-bills",
-      "imageUrl": "https://nbcsports.brightspotcdn.com/dims4/default/5214b4d/2147483647/strip/true/crop/6541x3679+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F05%2Fa6946c2b447aaa79a94e70f79312%2F2308058251.jpg"
-    },
-    {
-      "title": "Bills' Final Week 14 Injury Report: One Key Piece Out for Sunday Night Football",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-14-bills-final-one-key-piece-out-for-sunday-night-football",
-      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_95,w_3872,h_2178/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9ktwyp92vv3zsvwwm.jpg"
-    },
-    {
-      "title": "'The NFL Report' predicts Bills vs. Packers matchup",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/videos/the-nfl-report-predicts-bills-vs-packers-matchup",
-      "imageUrl": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/yga1iqag31dgufbcjwkg"
-    },
-    {
-      "title": "Bills HC Joe Brady doesn’t see a change in Josh Allen’s personality despite struggles",
+      "title": "Josh Allen and Bills get bad news in brutal Packers projection",
       "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-hc-joe-brady-doesn-002114847.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/89b961f63a1134c1c8f776b528aa62211163b60a0fdd3ac136902585734f7fc0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F26c9d83d9cac72f8dff9ec2d3ba3d9af.jpg_up.jpg"
+      "url": "https://sports.yahoo.com/nfl/articles/josh-allen-bills-bad-news-222814597.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/40736e2f5c2e845190a31e0798dfc2a8ba708529c1be234828d46ff1492911a6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_news_articles_584%2Ffde101039bdc0fc624adc9168ddf1854"
     },
     {
-      "title": "Bills QB Josh Allen’s 2026 struggles are ‘hard’ for Sean McDermott to watch",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-qb-josh-allen-2026-235634499.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/7af1a38ce4ad1856430348865b30b4e0d339b942c352f41f443f1e951f3a344a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fe06245cb038d0b5cc0f1708bd5ba6423.jpg_up.jpg"
-    },
-    {
-      "title": "Packers' defensive characteristic should worry Bills, Josh Allen in Week 14",
-      "source": "Msn",
-      "url": "https://www.msn.com/en-us/sports/football/packers-defensive-characteristic-should-worry-bills-josh-allen-in-week-14/ar-AA2jmEqK?ocid=BingNewsVerp",
-      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jmNUH.img?w=768&h=432&m=4&q=70"
-    },
-    {
-      "title": "Packers expecting Lukas Van Ness to play through injury vs. Bills",
-      "source": "Msn",
-      "url": "https://www.msn.com/en-us/sports/football/packers-expecting-lukas-van-ness-to-play-through-injury-vs-bills/ar-AA2jhSYP?ocid=BingNewsVerp",
-      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jiJjF.img?w=768&h=512&m=4&q=75"
-    },
-    {
-      "title": "Cowboys Could Get Better Version of Sean McDermott After Year Off from NFL",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-could-get-better-version-sean-mcdermott-after-year-off-nfl",
-      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_224,w_5064,h_2848/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/cowboys_country/01m9kg5hxz9kn3wbz729.jpg"
-    },
-    {
-      "title": "NFL Fans Applaud ESPN's Donte Whitner For Holding Josh Allen Accountable",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/nfl-fans-applaud-espns-donte-194635209.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/d605878f44d53ca8ded20b44c02de3d30f511f7840d6b107bb48083e6697aef3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_spun_articles_751%2Fb803768ce14debbf673a56525cc48164.jpg"
-    },
-    {
-      "title": "The Josh Allen Detail Everyone Missed Could Decide Bills-Packers on Sunday Night",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/bills/onsi/week-14-the-josh-allen-detail-everyone-missed-could-decide-bills-packers-on-sunday-night",
-      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_840,y_331,w_3706,h_2084/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9jvk3k3dh6yvj1nmz.jpg"
-    },
-    {
-      "title": "Hailee Steinfeld's 30th Birthday Gift Is for Bills Fans",
-      "source": "Stepoutbuffalo",
-      "url": "https://stepoutbuffalo.com/hailee-steinfeld-queen-city-vintage-collab/",
-      "imageUrl": "https://stepoutbuffalo.com/wp-content/uploads/2026/12/FEATURE-IMAGE-1000-x-628-SOB-2026-12-11T162833.867.jpg"
-    },
-    {
-      "title": "Breaking down Packers final injury of Week 14 vs. Bills",
+      "title": "Bills' TJ Parker 'ready for anything' ahead of big opportunity vs. Packers",
       "source": "USA Today",
-      "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/11/packers-bills-final-injury-report-breaking-down-week-14-out-in/93196208007/",
-      "imageUrl": "https://packerswire.usatoday.com/gcdn/authoring/authoring-images/2026/12/09/SPAC/93167081007-gb-ir-buf-w-14.png?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp"
+      "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/12/buffalo-bills-tj-parker-ready-for-anything-green-bay-packers-rousseau-nfl/93210595007/",
+      "imageUrl": "https://billswire.usatoday.com/gcdn/authoring/authoring-images/2026/12/09/USAT/93159152007-20261004-t-172621-z-647358354-mt-1-usatoday-29996715-rtrmadp-3-nflnewenglandpatriotsatbuffalobills.JPG?crop=2939,1653,x0,y151&width=2939&height=1653&format=pjpg&auto=webp"
     },
     {
-      "title": "Which gif best represents the Chiefs-Bills-Bengals rivalry?",
-      "source": "NFL.com",
-      "url": "https://www.nfl.com/videos/which-gif-best-represents-the-chiefs-bills-bengals-rivalry",
-      "imageUrl": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/k29fcjurmkhmbnorrzw7"
-    },
-    {
-      "title": "Josh Allen's week 14 stats prediction signals trouble for Packers",
-      "source": "Msn",
-      "url": "https://www.msn.com/en-us/news/other/josh-allens-week-14-stats-prediction-signals-trouble-for-packers/ar-AA2jmhLm?ocid=BingNewsVerp",
-      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jn8vs.img?w=768&h=432&m=4&q=70"
-    },
-    {
-      "title": "3 potential X-factors on the Bills offense at Packers in Week 14",
-      "source": "USA Today",
-      "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/11/x-factors-buffalo-bills-packers-micah-parsons-dj-moore-james-cook-nfl/93196999007/",
-      "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/11/USAT/93197260007-20221031-t-071230-z-1339174818-mt-1-usatoday-19333982-rtrmadp-3-billsrunningbackjamescookcutsbackagainstpackers.JPG?auto=webp&crop=6130,3448,x0,y0&format=pjpg&width=1200"
-    },
-    {
-      "title": "Bills vs. Packers injury update: Buffalo star pass rusher misses practice with knee injury",
-      "source": "USA Today",
-      "url": "https://www.usatoday.com/story/sports/football/nfl/bills/2026/12/09/bills-packers-injury-report-rousseau-parsons-knee/93167623007/",
-      "imageUrl": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/08/USAT/93151495007-20261101-t-203320-z-1548874221-mt-1-usatoday-30248516-rtrmadp-3-nflbaltimoreravensatbuffalobills.JPG?crop=4031,2269,x0,y209&width=3200&height=1802&format=pjpg&auto=webp"
-    },
-    {
-      "title": "Bills’ Loss to Patriots Should Serve as a Wake-Up Call",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-loss-patriots-serve-wake-215623522.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/a3adf8d86b58c0be3330e85e38d494c36e1d6e18bbd83bf3d3e3606186493b00/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_lead_articles_184%2Fb9628efd09e946ff63d2005d7d524cb3.jpg"
-    },
-    {
-      "title": "Matthew Golden and every WR the Bills could've drafted since Stefon Diggs' exit",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/matthew-golden-every-wr-bills-213901692.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/f13750d695a2db62ad77c4ecf57a28e62b796bc82aa0220587007ef7ccf323dc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_news_articles_584%2Fe8c71dc12cdee940da4ddcead9c92242"
-    },
-    {
-      "title": "NFL analyst devises plan for Packers to attack Bills' biggest weakness",
-      "source": "Msn",
-      "url": "https://www.msn.com/en-us/news/other/nfl-analyst-devises-plan-for-packers-to-attack-bills-biggest-weakness/ar-AA2jmUHW?ocid=BingNewsVerp",
-      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jnBu8.img?w=768&h=432&m=4&q=70"
-    },
-    {
-      "title": "Tom Brady doesn’t hold back on Josh Allen amid Bills QB’s slump",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/tom-brady-doesn-t-hold-230320601.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/3d079ce3a41efe2f08446b594ee37ff42c8ef74ac62849d95adaf3a10cab00a5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F6aea89553c1d84581ceddfdcef0b0b7c.jpg"
-    },
-    {
-      "title": "Packers-Bills Final Injury Report: ‘Worst-Case Scenario, Cut It Off, Right?’",
+      "title": "Greg Rousseau's Injury Status Thrusts Bills' Second-Round Rookie into Spotlight",
       "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/packers/onsi/packers-bills-final-injury-report-worst-case-scenario-cut-it-off-right",
-      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_1125,y_109,w_1953,h_1098/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/packer_central/01m9kgg4hk5pre9mep7r.jpg"
+      "url": "https://www.si.com/nfl/bills/onsi/week-14-greg-rousseau-s-injury-status-thrusts-bills-second-round-rookie-into-spotlight",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_207,w_3484,h_1959/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9p2b4r64s3rcb6yjf.jpg"
     },
     {
-      "title": "NFL predictions: Packers look to pull upset at home over Bills",
-      "source": "Acmepackingcompany",
-      "url": "https://www.acmepackingcompany.com/green-bay-packers-odds/90758/packers-vs-bills-predictions-week-14-picks",
-      "imageUrl": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-1244640565.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "title": "Packers Injury Report: Green Bay lists 5 questionable, 2 out vs. the Bills",
-      "source": "Acmepackingcompany",
-      "url": "https://www.acmepackingcompany.com/green-bay-packers-news/90876/packers-injury-report-green-bay-lists-5-questionable-2-out-vs-the-bills",
-      "imageUrl": "https://platform.acmepackingcompany.com/wp-content/uploads/sites/3/2026/12/gettyimages-2307328098.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C78.493788507431&w=1200"
-    },
-    {
-      "title": "Javon Bullard on Xavier McKinney: 'The sky is the limit for him'",
-      "source": "Packers",
-      "url": "https://www.packers.com/video/javon-bullard-on-xavier-mckinney-the-sky-is-the-limit-for-him-dec-11-2026",
-      "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/z8f7fcvkuxds3v5wibk3"
-    },
-    {
-      "title": "Packers add starting C Sean Rhyan to injury report before facing Bills",
+      "title": "Packers activate DL Jonathan Ford, boosting run D ahead of Bills clash",
       "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/packers-add-starting-c-sean-211305504.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/6288e36e67447425f74196400b71beb63526288e9124a87b2e29cb2b41c19d9d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgreen_bay_packers_wire_usa_today_sports_articles_327%2Fdb59f98dc066d507116c7bf5aa0018e6.jpg"
+      "url": "https://sports.yahoo.com/nfl/articles/packers-activate-dl-jonathan-ford-214509500.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/1c0825d266d5f8e2af12a9fa5d65df85617f1d4534be7a56ec1898abea525929/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgreen_bay_packers_wire_usa_today_sports_articles_327%2Fbdebaf4cac353863b91c57c21d9e65b4.jpg"
     },
     {
-      "title": "Packers prepare for Sunday night showdown with Bills at Lambeau Field",
-      "source": "Yahoo",
-      "url": "https://www.yahoo.com/news/videos/packers-prepare-sunday-night-showdown-225407476.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/1b46d9c55d988d775e23a99c51db9aa2a132eb10a92d3e29fef135c40af6878a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftmj4_milwaukee_scripps_311%2F6f259608f1ca97733a941b69018eee5b.jpg"
+      "title": "Packers activate Jonathan Ford and Jacob Monk off injured reserve",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-activate-jonathan-ford-jacob-214014632.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/259ad1a6fe54b477dfc5018c6e303514764bacf843caacc6d7ed3df8143dabcc/lightyear_networkapi/resizefill_w333_h499%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmilwaukee_journal_sentinel_natl_articles_362%2Fe1533decdbe2614ca796a964f35c7775.jpg"
     },
     {
-      "title": "Sean McDermott talks struggles for Bills QB Josh Allen",
+      "title": "Photos | Buffalo Bills Travel to Green Bay",
+      "source": "Buffalo Bills",
+      "url": "https://www.buffalobills.com/photos/photos-buffalo-bills-travel-to-green-bay",
+      "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/no1czurykksmrd5dsx8y"
+    },
+    {
+      "title": "How to watch Green Bay Packers vs Buffalo Bills NFL game LIVE: Jordan Love hopes to help save the Packers' playoff hopes, online streams, TV channels and kick-off time",
+      "source": "Goal",
+      "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-green-bay-packers-v-buffalo-bills/bltade9f6729f3592e8",
+      "imageUrl": "https://assets.goal.com/images/v3/getty-2307583143/crop/MM5DEMJXGY5DCMRSGQ5G433XMU5DENBVHI2DIOI=/GettyImages-2307583143.jpg"
+    },
+    {
+      "title": "Packers’ Roster Moves Aimed at Helping Defense, Special Teams vs. Bills",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/nfl/packers/onsi/packers-roster-moves-aimed-at-helping-defense-special-teams-vs-bills",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_895,y_123,w_1600,h_900/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/packer_central/01m9p2qkdd0395m5bshm.jpg"
+    },
+    {
+      "title": "Report: Bills' Concern Level With Josh Allen Amid QB's Struggles",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/nfl/bills/onsi/report-bills-concern-level-with-josh-allen-amid-struggles",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_41,w_2659,h_1495/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9nmbnahey5d7h0y93.jpg"
+    },
+    {
+      "title": "Numbers to know: How 7, 10 and 243.5 may frame the Bills-Packers matchup",
+      "source": "Buffalo News",
+      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_82c9c798-0b7b-47e8-92c6-8b581a8b1a9b.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/assets/v3/editorial/8/2c/82c9c798-0b7b-47e8-92c6-8b581a8b1a9b/6b199f77ecf90.preview.jpg?crop=1820%2C956%2C0%2C91&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "Packers make 5 roster moves before facing Bills on SNF",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/packers-5-roster-moves-facing-212211260.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/339119908fd7baf3dcb75c344b17406d76419187180455e89c09656178b3656c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgreen_bay_packers_wire_usa_today_sports_articles_327%2F064cac2c91ebd379cb74f15a91315c29.jpg"
+    },
+    {
+      "title": "Five Key Things to Know About Bills vs. Packers in Week 14",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/nfl/bills/onsi/week-14-five-key-things-to-know-about-bills-vs-packers",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_4972,h_2796/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9e1dxvg7pardxpsdd.jpg"
+    },
+    {
+      "title": "Former Bills' top draft pick is available after being waived",
       "source": "USA Today",
-      "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/11/sean-mcdermott-talks-struggles-buffalo-bills-josh-allen-nfl/93196253007/",
-      "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/12/11/USAT/93196344007-20240820-t-211624-z-1125125549-mt-1-usatoday-24038296-rtrmadp-3-nflbuffalobillsatpittsburghsteelers.JPG?auto=webp&crop=2915,1641,x0,y151&format=pjpg&width=1200"
+      "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/12/former-buffalo-bills-top-draft-pick-aj-epenesa-free-agent-nfl/93209973007/",
+      "imageUrl": "https://billswire.usatoday.com/gcdn/authoring/authoring-images/2025/12/22/SBIL/87876802007-usatsi-27867409.jpg?crop=5004,2816,x0,y153&width=3200&height=1801&format=pjpg&auto=webp"
     },
     {
-      "title": "3 reasons the Packers can upset vs. Bills, and 2 they might not",
+      "title": "Bills at Packers, Week 14: Opponent Preview",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/bills-packers-week-14-opponent-203124571.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/ebdce4d4153189f1d25799d1056a46e5f3ac21d8741f0c0e3b8fa1307af0a21a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F6858f072ce52114885ea03bc5b6c6d41.jpg"
+    },
+    {
+      "title": "Packers vs Bills: 3 takeaways from Buffalo's offensive scouting report",
       "source": "Lombardiave",
-      "url": "https://lombardiave.com/reasons-green-bay-packers-can-beat-buffalo-bills-nfl-week-14-01m9jpk8a4yq",
-      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_2099,y_72,w_5518,h_3103/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/51/01m9k1wmwcdz7wk94gex.jpg"
+      "url": "https://lombardiave.com/packers-vs-bills-takeaways-offense-scouting-report-nfl-week-14-01m9nrnczfrq",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_1237,y_0,w_5643,h_3174/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/GettyImages/mmsport/51/01m9nrr67p01qak4nsm1.jpg"
     },
     {
-      "title": "‘Hard To Watch,’ ‘Check In on the Mental Part of the Game’ — Former Bills HC Sean McDermott Makes Feelings Known on Josh Allen’s Struggles",
+      "title": "Bills' level of concern about Josh Allen revealed before Packers clash",
+      "source": "Msn",
+      "url": "https://www.msn.com/en-us/sports/football/bills-level-of-concern-about-josh-allen-revealed-before-packers-clash/ar-AA2jqxUf?ocid=BingNewsVerp",
+      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jq65g.img?w=768&h=512&m=4&q=88"
+    },
+    {
+      "title": "Packers vs. Bills on 'SNF': Will Buffalo drop two straight with No. 1 seed on the line?",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nfl/news/packers-vs-bills-sunday-night-football-how-to-watch-preview-prediction/",
+      "imageUrl": "https://sportshub.cbsistatic.com/i/r/2026/12/12/8a01a2af-33f1-4c10-af4a-610ea92a2a0b/thumbnail/1200x675/6567a1a6ecfd419c7a5f98ceae2f0126/josh-allen-bills-11.jpg"
+    },
+    {
+      "title": "In the Community | Bills & Delta Air Lines Surprise Fans at Buffalo Niagara Airport",
+      "source": "Buffalo Bills",
+      "url": "https://www.buffalobills.com/photos/in-the-community-bills-delta-air-lines-surprise-fans-at-buffalo-niagara-airport",
+      "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/twv135ps87nxhrfkqj5d"
+    },
+    {
+      "title": "What a win over the Bengals would mean for the Chiefs' playoff push",
+      "source": "Arrowheadaddict",
+      "url": "https://arrowheadaddict.com/what-a-win-over-the-bengals-would-mean-for-chiefs-playoff-push",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_396,y_49,w_2847,h_1601/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/130/01m9hkj532ka4338pgse.jpg"
+    },
+    {
+      "title": "NFL betting predictions: Don’t pick team in Bills-Packers game",
+      "source": "Reviewjournal",
+      "url": "https://www.reviewjournal.com/sports/betting/nfl-betting-predictions-dont-pick-team-in-bills-packers-game-3926175/",
+      "imageUrl": "https://www.reviewjournal.com/wp-content/uploads/2026/12/22395024_web1_22282997-960c94a9854a442dae66fef7a875307c.jpg"
+    },
+    {
+      "title": "Bills QB Josh Allen has 'vivid dreams' of winning Super Bowl, righting wrongs of 1990s losses",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/bills-qb-josh-allen-has-vivid-dreams-of-winning-super-bowl-righting-wrongs-of-1990s-losses",
+      "imageUrl": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/hg6ks88qumts9yx9u6yt"
+    },
+    {
+      "title": "Is Joshua Palmer the missing piece of the Buffalo Bills offense?",
+      "source": "Buffalo Rumblings",
+      "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147486/is-joshua-palmer-the-missing-piece-of-the-buffalo-bills-offense",
+      "imageUrl": "https://platform.buffalorumblings.com/wp-content/uploads/sites/51/2026/11/gettyimages-2295827872.jpg?quality=90&strip=all&crop=0%2C10.722992686144%2C100%2C78.554014627713&w=1200"
+    },
+    {
+      "title": "Bills QB Josh Allen doesn't blame Joe Brady for slump",
       "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/hard-watch-check-mental-part-202033639.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/0827a1e0f4b2a4c477669be8d6368837cfa3a516f414449ca204d03b2921578e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F7cb39a235f5cacb8d06554b81aab75f6.jpg"
+      "url": "https://sports.yahoo.com/nfl/articles/bills-qb-josh-allen-doesnt-175602658.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/894ed4f192378d7ff0fec958d6299a6fbd4ef0c4081734192ceacde2c2715242/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsyracuse_com_articles_331%2Fa37e9a90ef10cc9663ebbd432f88e83b.jpg"
     },
     {
-      "title": "UB notebook: Messiah Burch nursing injury ahead of bowl game against North Texas",
-      "source": "Buffalo News",
-      "url": "https://buffalonews.com/sports/college/football/article_f57888a2-0f9e-4e1d-b333-03891934cc6d.html",
-      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/assets/v3/editorial/f/57/f57888a2-0f9e-4e1d-b333-03891934cc6d/6b1c5396912fa.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
-    },
-    {
-      "title": "Packers list five questionable, rule out two vs. Bills",
-      "source": "Packers",
-      "url": "https://www.packers.com/news/packers-list-five-questionable-rule-out-two-vs-bills-week-14-injury-report",
-      "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/packers/vfxw0qbolzwjvofgntic"
-    },
-    {
-      "title": "3 Biggest X-Factors For Bills to Take Down Packers on SNF in Week 14",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/3-biggest-x-factors-bills-201404279.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/dc2210843ba537b7779ebb28b20d604caebc4d9316e85a5289a67bf3dd655cc5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_buffalo_bills_948%2F32fecbeb176aaafca477a605b1d7b409.jpg"
-    },
-    {
-      "title": "Bills Rule Out NFL QB Hits Leader Greg Rousseau Against Packers",
-      "source": "Fox Sports",
-      "url": "https://www.foxsports.com/stories/nfl/buffalo-bills-injury-green-bay-packers-week-14",
-      "imageUrl": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/1294/728/rousseauh1.jpg?ve=1&tl=1"
-    },
-    {
-      "title": "Bills rule out pass rusher Greg Rousseau from playing against Packers on Sunday night",
-      "source": "Apnews",
-      "url": "https://apnews.com/article/bills-greg-rousseau-knee-injury-33b9c2dbd8009736c8c2e31344fc31f5",
-      "imageUrl": "https://dims.apnews.com/dims4/default/60d55a1/2147483647/strip/true/crop/4112x2742+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fa9%2Fbb%2Fc7f1a14225a59097a906038a4e34%2F59c63d1a4d3d478092519676a1a5f3cd"
-    },
-    {
-      "title": "Join us for Tom Silverstein’s live chat during Packers-Bills game",
+      "title": "Ex-49ers receiver says Jaxon Smith-Njigba is best in the NFL",
       "source": "USA Today",
-      "url": "https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/11/tom-silverstein-hosts-live-chat-during-packers-bills-game/93195489007/",
-      "imageUrl": "https://packerswire.usatoday.com/gcdn/authoring/authoring-images/2026/09/23/PMJS/91909337007-ts.jpg?crop=4031,2269,x0,y377&width=3200&height=1802&format=pjpg&auto=webp"
+      "url": "https://seahawkswire.usatoday.com/story/sports/nfl/seahawks/2026/12/12/ex-49ers-receiver-says-jaxon-smith-njigba-is-best-in-the-nfl/93134994007/",
+      "imageUrl": "https://seahawkswire.usatoday.com/gcdn/authoring/authoring-images/2026/11/30/SSEA/93020154007-20261129-t-193516-z-1566618464-mt-1-usatoday-30476143-rtrmadp-3-nflseattleseahawksatsanfrancisco-49-ers.JPG?crop=3757,2114,x0,y195&width=3200&height=1801&format=pjpg&auto=webp"
     },
     {
-      "title": "‘It Is Head-Scratching,’ ‘Accuracy Is About As Bad as I’ve Ever Seen It’ — Dan Orlovsky Delivers Harsh Assessment of Josh Allen’s ‘Disappointing’ Form",
+      "title": "The Eagles just cut ties with a former Bills defender. Could Buffalo bring him back?",
+      "source": "Msn",
+      "url": "https://www.msn.com/en-us/news/other/the-eagles-just-cut-ties-with-a-former-bills-defender-could-buffalo-bring-him-back/ar-AA2jqkXZ?ocid=BingNewsVerp",
+      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jqdez.img?w=768&h=512&m=4&q=80"
+    },
+    {
+      "title": "Sean McDermott Landing Spots Ranked: 6 Best Fits for Top HC Candidate in 2027 NFL Coaching Carousel",
+      "source": "Sportsnaut",
+      "url": "https://sportsnaut.com/nfl/sean-mcdermott-landing-spots-nfl-coaching-carousel-2027",
+      "imageUrl": "https://media.sportsnaut.com/wp-content/uploads/2026/12/Buffalo-Bills-head-coach-Sean-McDermott-talks-to-one-of-the-assistant-coaches-during-second-half-action-against-the-Philadelphia-tagreuters-com2026newsml_mt1usatoday280449231837523496-1600x900.jpg"
+    },
+    {
+      "title": "Josh Allen owns his slump. Now Joe Brady has to push him out of it",
+      "source": "Syracuse",
+      "url": "https://www.syracuse.com/buffalo-bills/2026/12/josh-allen-owns-his-slump-now-joe-brady-has-to-push-him-out-of-it-parrino.html",
+      "imageUrl": "https://www.syracuse.com/resizer/v2/URK66QFNJJDC5DNHPNGT4AXTMY.jpg?auth=6d5d517fc0c294166265802edced9f1136088fd8b5f072fd8698062667ed8a84&width=1280&smart=true"
+    },
+    {
+      "title": "Packers Run Defense Is a \"Worrying\" Problem Before Bills Game, Chris Simms Says, but He Still Picks an Upset",
+      "source": "Profootballnetwork",
+      "url": "https://www.profootballnetwork.com/chris-simms-packers-bills-upset-pick/",
+      "imageUrl": "https://statico.profootballnetwork.com/wp-content/uploads/2026/12/12113006/feels-its-falling-apart-12-12-26.png"
+    },
+    {
+      "title": "Bill Belichick’s Potential NFL Destination in Florida Surfaces: Report",
       "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/head-scratching-accuracy-bad-ve-200650465.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/58b4aca457d74f4df221bcdceffd928d28fbc80fb4ea0381194044c84d7f411a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2Ffa7b08e768fe879c50600be96897a334.jpg"
+      "url": "https://sports.yahoo.com/nfl/articles/bill-belichick-potential-nfl-destination-181707760.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/e166c3965faeb886b87f265289d8b689354f44ab095275970afdad64a06d36a2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fcee06c20c3a94c5939f0329bd0d0cf49.jpg"
     },
     {
-      "title": "Bills-Packers preview: Why Buffalo can be trusted to bounce back in Week 14",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/video/bills-packers-preview-why-buffalo-can-be-trusted-to-bounce-back-in-week-14-200650382.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/b14e968130dce41479d07ec225086080cf3698f731634f7965c8e85a63b2ec6d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F20261211-ysd-bills-packers_6440.jpg"
-    },
-    {
-      "title": "3 Biggest X-Factors For Packers to Upset Bills on SNF",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/3-biggest-x-factors-packers-194545138.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/173fc42ea53ff00c209dc15b4e8d34ab1f77e5458864cf5a006d40097624d604/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_green_bay_packers_articles_229%2Fbe51f90df2bcd8ca100415858f6d6325.jpg"
-    },
-    {
-      "title": "Packers’ WR investment is paying off: What Bills can learn from Christian Watson, Matthew Golden breakouts",
-      "source": "Sporting News",
-      "url": "https://www.sportingnews.com/us/nfl/news/packers-wr-investment-bills-learn-watson-golden/483fe7a15c7570d681f7243a",
-      "imageUrl": "https://library.sportingnews.com/styles/twitter_card_120x120/s3/2025-12/USATSI_27769320.jpg?itok=puTEYH8w"
-    },
-    {
-      "title": "Greg Rousseau’s injury update is a massive blow to Bills’ defense for Packers tilt",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/greg-rousseau-injury-massive-blow-195528144.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/49771dd2bc1b96db20d2273ef28be66eb15c197288a644a512905caa1d83a729/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F78ee341eafbdda47ed402dea53632862.jpg_up.jpg"
-    },
-    {
-      "title": "Joe Brady Rules Out Greg Rousseau vs. Packers, Predicts When Bills' OLB May Return",
-      "source": "Sports Illustrated",
-      "url": "https://www.si.com/nfl/bills/onsi/injuries-week-14-joe-brady-rules-out-greg-rousseau-vs-packers-predicts-when-bills-olb-may-return",
-      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_240,w_4032,h_2268/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9k9kwb78tyat8nfcv.jpg"
-    },
-    {
-      "title": "Mike Vrabel optimistic as Patriots look to regroup after close loss to Vikings",
-      "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/mike-vrabel-optimistic-patriots-look-193429636.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/1476b08d6d8e4eafa0c74495f412a040cf31f87c43c6b9fc9cfd598e97c225c6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F86deebd267bb7ffcf3c2e20e7eb3b951.jpg"
-    },
-    {
-      "title": "How Sean McDermott would ‘check in’ with Josh Allen right now",
+      "title": "NFL MVP watch: Why Josh Allen is almost down to his last at-bat",
       "source": "Buffalo News",
-      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_eec6dc60-46cd-474e-9a25-59f9a766d147.html",
-      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/assets/v3/editorial/e/ec/eec6dc60-46cd-474e-9a25-59f9a766d147/6b1c45dd537d0.preview.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize"
+      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_54bd2ef1-53ac-4ee3-82a8-f51bcb30b82f.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/assets/v3/editorial/5/4b/54bd2ef1-53ac-4ee3-82a8-f51bcb30b82f/6b1320fbdd99e.preview.jpg?crop=1755%2C921%2C4%2C82&resize=1200%2C630&order=crop%2Cresize"
     },
     {
-      "title": "Bills Rule Out Greg Rousseau for Packers Game With Knee Injury",
+      "title": "Josh Allen's Struggles Dismissed by Bills Insider After Patriots Loss, 'No Worry in the Building'",
+      "source": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25544414-josh-allens-struggles-dismissed-bills-insider-after-patriots-loss-no-worry-building",
+      "imageUrl": "https://gsp-image-cdn.wmsports.io/cms/prod/bleacher-report/ap_images/2026-12/6991d25a230a418d845326be9ef1049a/Bills_Patriots_Football_84755_6000x3375_(0,0).jpg?w=1120&h=630"
+    },
+    {
+      "title": "‘Feels Like It’s Falling Apart’ — Former NFL QB Points to ‘Worrying’ Sign for Packers Ahead of Week 14 Game vs. Bills",
       "source": "Sports",
-      "url": "https://sports.yahoo.com/nfl/articles/bills-rule-greg-rousseau-packers-190449192.html",
-      "imageUrl": "https://s.yimg.com/lo/mysterio/api/08e237bad6ab36e749704b72b259e65bc2dd500e7fa6bc869a657d9f69e0351a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_buffalo_bills_948%2F51784d260560ded5ae3d51562eb1a218.jpg"
+      "url": "https://sports.yahoo.com/nfl/articles/feels-falling-apart-former-nfl-175045176.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/a1544b20354ed63ac32d5c3e6d02086afd2bbd4bd56b67edce7aff704f74b830/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2F93fc44530493702ed7df111896f32eca.jpg"
     },
     {
-      "title": "In the Lab | Buffalo Bills Week 14 Practice",
-      "source": "Buffalo Bills",
-      "url": "https://www.buffalobills.com/photos/in-the-lab-buffalo-bills-week-14-practice-dec-11-2026",
-      "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/dtxbqk8byeqqrmhxhiiw"
+      "title": "5 Bills to watch at Packers",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/5-bills-watch-packers-170000126.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/dbfef086a7e1c6ea08f4d2dbbf11e150df6212413f35274a4a0b83a6ba057a64/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F81fe905cb3f7ac6aa46a28ad66a0e491.jpg"
     },
     {
-      "title": "Bills rule out pass-rush leader Greg Rousseau from playing against Packers because of knee injury",
-      "source": "Wtop",
-      "url": "https://wtop.com/national/2026/12/bills-rule-out-pass-rush-leader-greg-rousseau-from-playing-against-packers-because-of-knee-injury/",
-      "imageUrl": "https://wtop.com/wp-content/uploads/2026/11/Chiefs_Bills_Football_95339-scaled.jpg"
+      "title": "Only 2 teams in NFL can clinch playoff berth in Week 14",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/only-2-teams-nfl-clinch-175130510.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/5b1395f6b634c56d77febc6ddf5779fd7bd2d5d4fa7dea8cd392ac94c7c61737/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Farizona_cardinals_wire_usa_today_sports_articles_662%2Fec1a337015fc0c64c495106afecb1e5c.jpg"
     },
     {
-      "title": "Joe Brady Talks The Opportunity The Team Has Going Into Lambeau Field",
-      "source": "Buffalo Bills",
-      "url": "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
-      "imageUrl": "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/qb2g3cuy3w74rw0h6amg"
+      "title": "Bills Mailbag: Is Dawson Knox playing 'some of the best football' of his career?",
+      "source": "Buffalo News",
+      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_93750351-213b-40d5-aeb9-27f5832ecd50.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/assets/v3/editorial/9/37/93750351-213b-40d5-aeb9-27f5832ecd50/6b1c44ace5396.preview.jpg?crop=1024%2C538%2C0%2C73"
+    },
+    {
+      "title": "3 keys to a Bills victory at the Packers in Week 14",
+      "source": "USA Today",
+      "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/12/keys-buffalo-bills-win-packers-joe-brady-josh-allen-james-cook-nfl/93206521007/",
+      "imageUrl": "https://billswire.usatoday.com/gcdn/authoring/authoring-images/2026/12/12/SBIL/93206707007-20261206-t-235517-z-743817025-mt-1-usatoday-30532731-rtrmadp-3-nflbuffalobillsatnewenglandpatriots.JPG?crop=3653,2056,x0,y190&width=3200&height=1802&format=pjpg&auto=webp"
+    },
+    {
+      "title": "Buffalo Bills Coach Gets Blasted Over Josh Allen Situation",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/buffalo-bills-coach-gets-blasted-172049287.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/7b13741627675ebc6fe46d0e3117c0b8bd4a59b8e37ff7bdcd317011d95b95fa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgridiron_heroics_307%2Fe30ece58877e4329880c5fd34d454c69.jpg_up.jpg"
+    },
+    {
+      "title": "ESPN Lists Guard as Bills Need With Left Guard Alec Anderson Headed for Free Agency",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/espn-lists-guard-bills-left-142200797.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/150dd7bbcb29d63b2f1dba199bcf0d5005c86a3dca02d5465f5784398f9636a3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fathlon_sports_articles_610%2Fc8d4271277813f6fb4c4e1c226e332bc.jpg"
+    },
+    {
+      "title": "Bills' rookie head coach rightfully not worried about Josh Allen down stretch",
+      "source": "Msn",
+      "url": "https://www.msn.com/en-us/news/other/bills-rookie-head-coach-rightfully-not-worried-about-josh-allen-down-stretch/ar-AA2jpQg6?ocid=BingNewsVerp",
+      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jqahD.img?w=768&h=432&m=4&q=70"
+    },
+    {
+      "title": "Josh Allen's Super Bowl Dreams Go Beyond the Game-Winning Play As Bills QB Imagines Buffalo Parade",
+      "source": "Sports",
+      "url": "https://sports.ndtv.com/us/nfl/josh-allens-super-bowl-dreams-go-beyond-the-game-winning-play-as-bills-qb-imagines-buffalo-parade-12455020",
+      "imageUrl": "https://c.ndtvimg.com/2026-12/k3j81ri3g_josh-allen_625x300_12_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900"
+    },
+    {
+      "title": "NFL Week 14 Best Bets (Predictions for Chiefs vs. Bengals Showdown, Bills vs. Packers on Sunday Night)",
+      "source": "Sports Illustrated",
+      "url": "https://www.si.com/betting/nfl-week-14-best-bets-predictions-for-chiefs-vs-bengals-showdown-bills-vs-packers-on-sunday-night-2026",
+      "imageUrl": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_0,w_5796,h_3260/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/si/01m9g4jdt8h9yeyf1kj5.jpg"
+    },
+    {
+      "title": "Packers head coach Matt LaFleur says Bills Josh Allen is his favorite QB to watch",
+      "source": "Msn",
+      "url": "https://www.msn.com/en-us/news/other/packers-head-coach-matt-lafleur-says-bills-josh-allen-is-his-favorite-qb-to-watch/ar-AA2jq2E7?ocid=BingNewsVerp",
+      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jptzA.img?w=768&h=432&m=4&q=70"
+    },
+    {
+      "title": "Bills vs. Packers prediction, odds, time: NFL Week 14 'Sunday Night Football' picks from proven model",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/betting/news/bills-packers-prediction-odds-time-nfl-week-14-sunday-night-football-picks/",
+      "imageUrl": "https://sportshub.cbsistatic.com/i/r/2026/11/13/0b5ba0fb-e8bd-4ba2-af0f-bb818b648aaa/thumbnail/1200x675/ed23a24925643088fd42b9c69d834d71/josh-allen-buffalo-bills-imagn-images.jpg"
+    },
+    {
+      "title": "ESPN Insider Drops Update on Sean McDermott’s Future After HC Announces Intention to Return to NFL",
+      "source": "Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/espn-insider-drops-sean-mcdermott-152943846.html",
+      "imageUrl": "https://s.yimg.com/lo/mysterio/api/09df16f7f719c891a9bd6ee7c5bb9d0c72ec52d70cb6fca32c3370c16eaa6ce8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F5ee68504a503755fae78ab8b36522e2c.jpg"
+    },
+    {
+      "title": "Four keys for the Buffalo Bills to beat the Green Bay Packers on Sunday night",
+      "source": "Buffalo News",
+      "url": "https://buffalonews.com/sports/professional/nfl/bills/article_698ceb8c-7a4f-4f99-b0ad-30d238077274.html",
+      "imageUrl": "https://bloximages.chicago2.vip.townnews.com/buffalonews.com/content/tncms/assets/v3/editorial/6/98/698ceb8c-7a4f-4f99-b0ad-30d238077274/6b1c68f178574.preview.jpg?crop=1754%2C921%2C5%2C67&resize=1200%2C630&order=crop%2Cresize"
+    },
+    {
+      "title": "What uniforms the Bills, Packers will wear in Week 14",
+      "source": "USA Today",
+      "url": "https://billswire.usatoday.com/story/sports/nfl/bills/2026/12/12/uniforms-buffalo-bills-green-bay-packers-wear-nfl-week-14/93206484007/",
+      "imageUrl": "https://www.gannett-cdn.com/authoring/authoring-images/2026/09/12/USAT/91720364007-20231126-t-200500-z-1700963526-mt-1-usatoday-21977413-rtrmadp-3-nflbuffalobillsatphiladelphiaeagles.JPG?auto=webp&crop=2506,1410,x0,y167&format=pjpg&width=1200"
+    },
+    {
+      "title": "Six Bills' players who'll play pivotal roles vs. Packers on Sunday Night Football",
+      "source": "Msn",
+      "url": "https://www.msn.com/en-us/news/other/six-bills-players-wholl-play-pivotal-roles-vs-packers-on-sunday-night-football/ar-AA2jpFRz?ocid=BingNewsVerp",
+      "imageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jpZEh.img?w=768&h=432&m=4&q=70"
+    },
+    {
+      "title": "5 Green Bay Packers to watch vs. the Buffalo Bills",
+      "source": "Buffalo Rumblings",
+      "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147446/5-green-bay-packers-to-watch-vs-the-buffalo-bills",
+      "imageUrl": "https://platform.buffalorumblings.com/wp-content/uploads/sites/51/2026/12/gettyimages-2308564961.jpg?quality=90&strip=all&crop=0%2C10.726449592627%2C100%2C78.547100814746&w=1200"
+    },
+    {
+      "title": "Allen vs. DeVito! Buffalo Bills vs. New England Patriots FULL GAME | NFL 2026 Season Week 13",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3f6nuoB9228",
+      "imageUrl": "https://i.ytimg.com/vi/3f6nuoB9228/maxresdefault.jpg"
     },
     {
       "title": "DISCIPLINE: Buffalo Bills and Josh Allen Must DOMINATE Efficiency Battle vs. Packers Sunday Night",
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=glE8LebXxDE",
       "imageUrl": "https://i.ytimg.com/vi/glE8LebXxDE/maxresdefault.jpg"
+    },
+    {
+      "title": "Steve Kornacki Previews Green Bay Packers-Buffalo Bills Game",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=xVhvSrDJCJM",
+      "imageUrl": "https://i.ytimg.com/vi/xVhvSrDJCJM/maxresdefault.jpg"
     },
     {
       "title": "NFL Week 14 Preview 2026: Buffalo Bills vs. Green Bay Packers",
@@ -378,8 +396,14 @@
     {
       "title": "Can JOSH ALLEN & the BILLS get BACK ON TRACK vs Packers + Why the SKY is NOT falling in Buffalo",
       "source": "YouTube",
-      "url": "https://www.youtube.com/undefined",
-      "imageUrl": ""
+      "url": "https://www.youtube.com/watch?v=hgyyeLhQ10U",
+      "imageUrl": "https://i.ytimg.com/vi/hgyyeLhQ10U/maxresdefault.jpg"
+    },
+    {
+      "title": "Burrow vs. Mahomes! Are the Bills broken? NFL Week 14 DEEP dives",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=FCvboEMvSFQ",
+      "imageUrl": "https://i.ytimg.com/vi/FCvboEMvSFQ/maxresdefault.jpg"
     },
     {
       "title": "Sal Capaccio On Buffalo Bills Injury Report and Previewing Bills-Packers| Schopp and Bulldog",
@@ -448,6 +472,12 @@
       "imageUrl": "https://i.ytimg.com/vi/hkpJbo35X40/maxresdefault.jpg"
     },
     {
+      "title": "What Keon Coleman's Benching Reveals About Bills Discipline",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=TS004ep_8gg",
+      "imageUrl": "https://i.ytimg.com/vi/TS004ep_8gg/maxresdefault.jpg"
+    },
+    {
       "title": "Is Josh Allen DECLINING? Nick Wright on what's WRONG with Bills' star QB, Buffalo 1-seed in DANGER?",
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=dWdoa7JLNfM",
@@ -464,6 +494,12 @@
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=hIjfqqI18Qs",
       "imageUrl": "https://i.ytimg.com/vi/hIjfqqI18Qs/maxresdefault.jpg"
+    },
+    {
+      "title": "Sal Capaccio's Takeaways From Joe Brady's Presser and Thoughts On Josh Allen",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=omn64vus0as",
+      "imageUrl": "https://i.ytimg.com/vi_webp/omn64vus0as/maxresdefault.webp"
     },
     {
       "title": "Adam Schefter REVEALS How Packers Can UPSET Bills! | Bill Belichick Returning to NFL?!",
@@ -493,13 +529,25 @@
       "title": "Dan Orlovsky: Bills Prepare For Tough Challenge In Green Bay Against the Packers",
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=2C18crAdd-4",
-      "imageUrl": "https://i.ytimg.com/vi/2C18crAdd-4/maxresdefault.jpg"
+      "imageUrl": "https://i.ytimg.com/vi_webp/2C18crAdd-4/maxresdefault.webp"
     },
     {
       "title": "Mad Dog RIPS Stephen A. for leaving Bills off his A-List 🗣️ 'The hater strikes again!'",
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=0tm_pgrzKJM",
       "imageUrl": "https://i.ytimg.com/vi/0tm_pgrzKJM/maxresdefault.jpg"
+    },
+    {
+      "title": "FIRST TAKE | Stephen A. sends a STRONG message to Josh Allen ahead of Bills vs Packers in Week 14",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=RjkQwajylic",
+      "imageUrl": "https://i.ytimg.com/vi/RjkQwajylic/maxresdefault.jpg"
+    },
+    {
+      "title": "How CONFIDENT are you in Josh Allen and the Bills right now? | The Jeremy and Joe Show",
+      "source": "YouTube",
+      "url": "https://www.youtube.com/watch?v=NFLw0N7TvFE",
+      "imageUrl": "https://i.ytimg.com/vi/NFLw0N7TvFE/maxresdefault.jpg"
     },
     {
       "title": "PIVOT POINT: The Green Bay Packers' ENTIRE season swings on Sunday night against the Buffalo Bills",
@@ -511,7 +559,7 @@
       "title": "What Concerns Should the Buffalo Bills Have Despite Their Winning Record?",
       "source": "YouTube",
       "url": "https://www.youtube.com/watch?v=vHDFzfMc_70",
-      "imageUrl": "https://i.ytimg.com/vi/vHDFzfMc_70/maxresdefault.jpg"
+      "imageUrl": "https://i.ytimg.com/vi/vHDFzfMc_70/maxresdefault.jpg?v=6b183e41"
     },
     {
       "title": "Bills THERAPY SESSION: What NEEDS to CHANGE with Josh Allen & Joe Brady + Micah Hyde's PERSPECTIVE",
@@ -530,8 +578,8 @@
     "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/gczq24qedsai5hl3an0c",
     "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/cubua6wsmmeijvwf8h8d",
     "https://static.clubs.nfl.com/image/upload/t_editorial_landscape_12_desktop/bills/zdujmdxiascn3pnxwzst",
-    "https://nbcsports.brightspotcdn.com/dims4/default/5214b4d/2147483647/strip/true/crop/6541x3679+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F05%2Fa6946c2b447aaa79a94e70f79312%2F2308058251.jpg",
-    "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_95,w_3872,h_2178/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9ktwyp92vv3zsvwwm.jpg",
-    "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/yga1iqag31dgufbcjwkg"
+    "https://s.yimg.com/lo/mysterio/api/40736e2f5c2e845190a31e0798dfc2a8ba708529c1be234828d46ff1492911a6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_news_articles_584%2Ffde101039bdc0fc624adc9168ddf1854",
+    "https://billswire.usatoday.com/gcdn/authoring/authoring-images/2026/12/09/USAT/93159152007-20261004-t-172621-z-647358354-mt-1-usatoday-29996715-rtrmadp-3-nflnewenglandpatriotsatbuffalobills.JPG?crop=2939,1653,x0,y151&width=2939&height=1653&format=pjpg&auto=webp",
+    "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_207,w_3484,h_1959/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/ReutersImages/mmsport/bills_central/01m9p2b4r64s3rcb6yjf.jpg"
   ]
 }
